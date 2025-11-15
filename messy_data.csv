@@ -1,0 +1,61 @@
+employee_id,name,department,age,salary,joining_date,exit_date,performance_score,remarks
+1001.0,david,,unknown,65000,2020-01-10,,3,Excellent 
+1002.0,Bob,,45,,2020-01-10,,,Excellent 
+1003.0,david,it,45,82000,2021/03/15,2023-05-01,1,Excellent 
+1004.0,,HR,unknown,N/A,2021/03/15,NA,4,Needs improvement 
+1005.0,,IT,-5,82000,not_a_date,NA,5, average
+1006.0,david,HR,30,N/A,2020-01-10,,1,Excellent 
+1007.0,Alice,HR,,65000,2020-01-10,2023-05-01,5,Needs improvement 
+1008.0,,,25,-1000,not_a_date,,bad,Excellent 
+,EVE,HR,200,-1000,2020-01-10,2023-05-01,5,Needs improvement 
+1010.0,david,it,unknown,N/A,2020-01-10,,,Needs improvement 
+1011.0,,it,45,50000,2020-01-10,NA,5,
+1012.0,,HR,-5,50000,,2023-05-01,bad, good
+,Charlie,IT,unknown,,,,3, average
+1014.0,EVE,Sales,,50000,2021/03/15,2023-05-01,5, average
+1015.0,Alice,,30,65000,2021/03/15,2023-05-01,1,
+1016.0,Bob,,,82000,not_a_date,2023-05-01,3, average
+1017.0,Alice,IT,,,2020-01-10,NA,4, good
+,EVE,HR,200,82000,2021/03/15,2023-05-01,3,
+1019.0,david,,,50000,2021/03/15,NA,2, good
+1020.0,Bob,,unknown,65000,not_a_date,2023-05-01,2,
+1021.0,Bob,it,unknown,N/A,,2023-05-01,5,Excellent 
+1022.0,Bob,,,65000,2021/03/15,2023-05-01,bad,Excellent 
+1023.0,alice ,Sales,30,65000,2021/03/15,2023-05-01,2,Excellent 
+1024.0,Bob,,-5,,2021/03/15,,2, good
+1025.0,EVE,,45,50000,2021/03/15,,5, average
+1026.0,,IT,,82000,not_a_date,2023-05-01,2,Excellent 
+1027.0,,Finance,200,,2020-01-10,,3,
+1028.0,Alice,IT,,,2021/03/15,,5,Excellent 
+1029.0,Alice,,,50000,2020-01-10,,5,Excellent 
+1030.0,,IT,-5,,2021/03/15,,2, average
+1031.0,Alice,Finance,30,-1000,not_a_date,,3, good
+1032.0,alice ,finance,unknown,N/A,2021/03/15,,1, average
+,alice ,Finance,200,N/A,2020-01-10,,,Excellent 
+,david,IT,45,50000,not_a_date,2023-05-01,5,Needs improvement 
+,david,finance,-5,-1000,2020-01-10,,2,Excellent 
+1036.0,Alice,HR,25,-1000,2020-01-10,NA,4,
+,Charlie,it,unknown,N/A,not_a_date,2023-05-01,,Excellent 
+1038.0,Alice,HR,,-1000,not_a_date,,,Needs improvement 
+1039.0,david,IT,25,-1000,,2023-05-01,bad,
+1040.0,,,,N/A,2021/03/15,,2,Needs improvement 
+1041.0,david,HR,30,N/A,not_a_date,NA,2, average
+1042.0,,,-5,,2020-01-10,,2, average
+1043.0,Alice,HR,30,82000,not_a_date,,,
+1044.0,david,it,45,N/A,2020-01-10,,4,
+1045.0,alice ,Finance,25,50000,2021/03/15,,5,Excellent 
+1046.0,david,IT,unknown,,,,,
+1047.0,,,25,,2021/03/15,,2, good
+1048.0,,it,25,65000,2021/03/15,2023-05-01,,
+1049.0,alice ,it,45,N/A,,,4, good
+1050.0,Charlie,,-5,82000,not_a_date,,3,
+1051.0,Charlie,Finance,200,,2021/03/15,,1,
+1052.0,alice ,,200,-1000,2021/03/15,NA,1,Excellent 
+1053.0,Charlie,Finance,30,65000,2020-01-10,2023-05-01,, average
+1054.0,EVE,it,200,-1000,not_a_date,NA,5,Needs improvement 
+1055.0,,,-5,N/A,,NA,5,Excellent 
+1056.0,,HR,25,,2020-01-10,2023-05-01,bad,
+1057.0,EVE,,25,N/A,2021/03/15,,,
+1058.0,david,HR,45,-1000,not_a_date,NA,, good
+1059.0,,it,30,82000,2021/03/15,NA,, good
+1060.0,EVE,finance,unknown,N/A,not_a_date,2023-05-01,5,
